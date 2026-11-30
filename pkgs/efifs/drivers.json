@@ -1,0 +1,153 @@
+{
+  "tag": "diskcache-1",
+  "drivers": {
+    "afs": {
+      "aa64": "sha256-1ts2k1xh2tifN8OELaQZM8WnSX0y7CsbZRZAq26jzPE=",
+      "x64": "sha256-b8CZBiNYvCjZ7GZXq5JOF6Spq5sJydQKN6rWsQkNGuY="
+    },
+    "bfs": {
+      "aa64": "sha256-fhi5QGZFlswDuze1JE6fRHUKXzcKE3Yw0aJJYb5mVNk=",
+      "x64": "sha256-PdwATcNk3fow/XFHW8P0MZZgFQ+ku4Udxnw46uN2WB8="
+    },
+    "btrfs": {
+      "aa64": "sha256-6kQBdZxR4EmWgUIhu+cdrofGLCARasVHvufxYOzK4IQ=",
+      "x64": "sha256-FA8/qLlZJE9SygXBCZcQDccJVYZd/odnMoOLoPWKwTQ="
+    },
+    "cbfs": {
+      "aa64": "sha256-Xl76BdzI1x9zT0/HER9RBlzn8wGPRAkIocvnoe0u1Gg=",
+      "x64": "sha256-JKPeuAZ3ud+GVUJNhs8aMajq5yg0q1xotJfEfEaXJs8="
+    },
+    "cpio": {
+      "aa64": "sha256-21VD39Mp6BJ+xakFwS4LVcoUOjAL0TIAsG3mqqKzQrA=",
+      "x64": "sha256-Gtffy/8XX6pqBbYBJoc+zrIv4GQP2zJ4Z3qklH05XfY="
+    },
+    "cpio_be": {
+      "aa64": "sha256-8MCt4GMlp0ifMTx1NghgoEoSkJ58+W8wmIhL5l42q0U=",
+      "x64": "sha256-OSvQU2zM8A0fml4sI6+gfOMWzpmDXZ3WXagV3KHY7XM="
+    },
+    "erofs": {
+      "aa64": "sha256-hyYE9cOTRdipzNmlaXAs99LhOWw8D7y5Inu1uYn5yGI=",
+      "x64": "sha256-CekK3Ev6mBqhkAnGPGUp2/JCnt6/NY5el3jUrautU2A="
+    },
+    "exfat": {
+      "aa64": "sha256-vDJ/HKh/Dhjx546trNnZt3mqDONiFk3PFKpykb7wRaM=",
+      "x64": "sha256-SRTH6U2DoQrWJGKt/F55dSC1l/vbUztVDV/OoCeOApI="
+    },
+    "ext2": {
+      "aa64": "sha256-VXSxNPs7MdaJ0S9bGea+3Zaj41Iv6DHJ/PnQAvo49vs=",
+      "x64": "sha256-Wc82lMGggkgBZC3OrG3d69UFrW0B3dm29pfU8IhFq3A="
+    },
+    "f2fs": {
+      "aa64": "sha256-a7R7eHLvHK7OtjzLdHbMEWPWia1Vf8CvI7CxpVrhpGA=",
+      "x64": "sha256-IQ2eJmzSOpEOuRB0URS0d8u+0+Mxgx0QRwpNhqbOazU="
+    },
+    "fat": {
+      "aa64": "sha256-Mq0SxN6nFM7fdFG8cYznlKzGDQFsKItG70oj6ao8TJE=",
+      "x64": "sha256-lFk+4RQEq4NNXk/xz2PiAyw7UqWF3FBNXlZ/FDo/z6o="
+    },
+    "hfs": {
+      "aa64": "sha256-pRagqyvTXbm0OP/y0rB5ybvV4igbCjod0i15ZEXUiK4=",
+      "x64": "sha256-c4NZVtp0W3QtY9lYr4pQPAu1qACnvESrj1VmiNvKpwg="
+    },
+    "hfsplus": {
+      "aa64": "sha256-IhxtuI0TfS1ra6XiFfuuF9E+tQDxKthjl+isrnYZR70=",
+      "x64": "sha256-tEQKoHS7WQ9fviwL9Hj3s0lP2+pJdmSZa/9VaUkJQMU="
+    },
+    "iso9660": {
+      "aa64": "sha256-ixkpHYJ9nKP+l/VO0xxDpkghCISfLp0pJaizpxSD9wQ=",
+      "x64": "sha256-TNsBxOEmp3R+n3JLQGAZq2MBElEFcS7LvCchI4EXTmU="
+    },
+    "jfs": {
+      "aa64": "sha256-uyaAX75hYUsWv1aBdaTvkiRyhaMrdsW6g2gTbFQa4ZY=",
+      "x64": "sha256-zebeBKrSb5a8TXVQm40QqHSVOLk+4GVsKjvLWmILhjo="
+    },
+    "minix": {
+      "aa64": "sha256-bfx+fle3HT0avRV5oBcINtksACGcC1btHoiSoHThxrM=",
+      "x64": "sha256-lTWTCX5VY/zzK2sCnwzfRTHl/qqeDQjHJ9gWaenNSFk="
+    },
+    "minix2": {
+      "aa64": "sha256-15TTf6bCl8ASovbwks0WSfjQDK0Y9OXRDrurWtOsDjk=",
+      "x64": "sha256-+hCZ+8u7jTLCZPVxEGKUhFChQcaiG/UJlOi4lXHiHhI="
+    },
+    "minix2_be": {
+      "aa64": "sha256-3iH8mxjlFq4ku944rwGrT3xmbrlaYnMwGwz+2Rf4OEQ=",
+      "x64": "sha256-fayJifDH/uy5m/krNKSvg4SvN8zS0AgS60+TnHeT0Tg="
+    },
+    "minix3": {
+      "aa64": "sha256-3y1Jpdsz8mxyog1n76OXFTkDdIMDsbO7q/bUA3GyReQ=",
+      "x64": "sha256-/VlgXzp0RFLufG13llvbrsnyujL2sgvMGm+O/Apu3Sg="
+    },
+    "minix3_be": {
+      "aa64": "sha256-c6iAPcoHZrm9PkO4j+cveoE9oavqw1lvP9IxaaHHxTc=",
+      "x64": "sha256-hO9XMMx9cqh/eFyYsMjZja41V0eXr3BokFSoRT/+NcQ="
+    },
+    "minix_be": {
+      "aa64": "sha256-7cVPUV0brYcMHCSr7rTWOTB+fLytUu1ea23ZgO7XL3s=",
+      "x64": "sha256-T4GPF2BytqpQQY28CWg+IxkkSORxVPXOF1u1aL8aSyU="
+    },
+    "newc": {
+      "aa64": "sha256-tQUqInXZY06Co5Sy/wNQ0p8GoDP+VmtAJYnnCtJHNBA=",
+      "x64": "sha256-F8bvY1k67M3N8VMSl0hYLtizBViKx/p5f2eXwv/c1eI="
+    },
+    "nilfs2": {
+      "aa64": "sha256-aSuZkFYLozOE3zUTWXfZwcUwfqCEYY++Bk4BCCjilh0=",
+      "x64": "sha256-4DCsiqiB04rWUOClDV9VmGnkOp22vkdrjm7b1VH4j9Y="
+    },
+    "ntfs": {
+      "aa64": "sha256-sXR1kP+kds5KSnMZ3AZghQ7MpKyQleC8WoAapC18F4A=",
+      "x64": "sha256-DZogKp/HBouGNX5fepElWOwEdlNhoDtbkZoKXxf1Ucg="
+    },
+    "odc": {
+      "aa64": "sha256-LKA+tashkIOFsBGgPPxBnaTNlFjb4m5zQTbgNyzqquI=",
+      "x64": "sha256-c5CmblAI3ExMY2TxJJbfT2mFeQMrZs2TFjFXSJs6K8s="
+    },
+    "procfs": {
+      "aa64": "sha256-vK2R0x0WXXLLkUZIZjpvQgUQxU+AkDUW11CA5ESNftw=",
+      "x64": "sha256-TRxep4JcV4E3LqRQREx63wg1UMC8FkG7SDYCAZFGbFI="
+    },
+    "reiserfs": {
+      "aa64": "sha256-2/WM8gtMUJ0z5TljGkzpohmKziDYE/MSZZT3dxKSRsI=",
+      "x64": "sha256-EafIdDjttahbAADcu6SsKbuQwxNa6A4TK+JyeMUn/+k="
+    },
+    "romfs": {
+      "aa64": "sha256-WJZxH33hexK2+GaMUx8B6sbnZJ9J9159emYZQYX0fiY=",
+      "x64": "sha256-aUSX3FVSPHEyuxDYmJhvdrIu5jxNtIlk2knnqBUkBOc="
+    },
+    "sfs": {
+      "aa64": "sha256-iwC1ls67FruiT0FQaRRqovQtnZObPT9H4SVMltYvz5Y=",
+      "x64": "sha256-SzSiSNHSaXON416UDEqPoIYQcBcWpjM3nXBknoRGACc="
+    },
+    "squash4": {
+      "aa64": "sha256-aXR3VH5r+4wQWoTXWpuWQfnVmIxPPC1cq8Ml/BugCpk=",
+      "x64": "sha256-9QrOQpMc6+p2T1CRMNp7x7vNvp+fK3fXwF/H+OC23c8="
+    },
+    "tar": {
+      "aa64": "sha256-gmrqduh6h9wnaKvbb3+QmUarxFkmABooPJRhvjWl7Xo=",
+      "x64": "sha256-vcnf5wnBuUjGc4WW8axkoCvvjjszDBo5EK2uw2Fz3qU="
+    },
+    "udf": {
+      "aa64": "sha256-xLB9uBgIZaYDrnBFlxHWXf8qeQQGwmAea1N7AXGFBXo=",
+      "x64": "sha256-Y3wnMGZQgf+OrgBA7B5/suOiCxKJzK8jF4qMCY3Ydc8="
+    },
+    "ufs1": {
+      "aa64": "sha256-3qG8+YWgi+X4RhkcTd+R7z9aOuzYFv6VTep6Aps3a3Y=",
+      "x64": "sha256-5bLOWzVC4sX1XT+mS4EUBj9t61yt6qXUf6DOcg32wcg="
+    },
+    "ufs1_be": {
+      "aa64": "sha256-cJ+Zi5sqXdlY82swQ1k6mbH9atWpTGaElq7Z7RDkWD4=",
+      "x64": "sha256-6JPS0VW3j8ZmxU2Ehxg9+9wxxV5zI/7Khm2Jbn1kF4E="
+    },
+    "ufs2": {
+      "aa64": "sha256-xYiLsq8cDOZnJ9xx3bTtHdPLS00U80rMnr+2NgQqSJY=",
+      "x64": "sha256-DIaucnKap1F6kl5Os3hh/R4gU2ERbSOaPTAJnSzB/Hg="
+    },
+    "xfs": {
+      "aa64": "sha256-WTArWPW/VdKehUquHnPnbsZyziNa33D5E/h5ym87tPs=",
+      "x64": "sha256-HriKpXSyz0MQCRWaUei9NY0kxygaKSD8FN8BSi58XaE="
+    },
+    "zfs": {
+      "aa64": "sha256-bXoH4ni+7BO4V/0bLxLETyZXM47r3XpjU9i1l/aI97I=",
+      "x64": "sha256-IJaMlSVWDhrWZsvNtqFikkbCCRRENATga4SnsHSovXM="
+    }
+  }
+}
